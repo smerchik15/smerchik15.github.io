@@ -21,7 +21,7 @@ $('#year').textContent=new Date().getFullYear();
 try{if(localStorage.getItem('portfolio-work-menu-v1')==='1'){const a=external('Черновик','https://vladislav-work-draft.vladislavmitro.chatgpt.site/','owner-draft-link');a.title='Закрытые рабочие проекты — вход через ChatGPT';$('.main-nav').append(a);}}catch{}
 (data.traits||[]).forEach(t=>{const a=element('article','interest');a.append(element('h2','',t.title),element('p','',t.text));$('#traits').append(a);});
 const featured=element('section','featured-projects layout');featured.setAttribute('aria-label','Избранные проекты');
-for(const id of ['forge','onlimit-gaming']){const p=projects.find(p=>p.id===id);if(!p)continue;const a=element('a','featured-project featured-'+id);a.href='#/project/'+id;const image=element('img');image.src=id==='forge'?'forge-preview.png':'onlimit-gaming-preview.png';image.alt='Интерфейс '+p.title;image.width=900;image.height=600;const copy=element('div','featured-copy');copy.append(element('span','featured-kind',categoryName(p)),element('h2','',p.title),element('p','',p.subtitle),element('span','featured-open','Посмотреть проект'));a.append(image,copy);featured.append(a);}document.querySelector('.intro').after(featured);
+for(const id of ['forge','onlimit-gaming']){const p=projects.find(p=>p.id===id);if(!p)continue;const a=element('a','featured-project featured-'+id);a.href='#/project/'+id;const image=element('img');image.src=id==='forge'?'forge-20261201.jpg':'onlimit-gaming-20261201.jpg';image.alt='Интерфейс '+p.title;image.width=900;image.height=600;const copy=element('div','featured-copy');copy.append(element('span','featured-kind',categoryName(p)),element('h2','',p.title),element('p','',p.subtitle),element('span','featured-open','Посмотреть проект'));a.append(image,copy);featured.append(a);}document.querySelector('.intro').after(featured);
 function visibleProjects(){return projects.filter(p=>state.category==='all'||p.category===state.category);}
 function count(n){return n+' '+(n%10===1&&n%100!==11?'проект':n%10>=2&&n%10<=4&&(n%100<12||n%100>14)?'проекта':'проектов');}
 function updateHash(id){history.replaceState(null,'','#/project/'+encodeURIComponent(id));}
@@ -35,11 +35,8 @@ function renderTabs(focusId){
 }
 function stage(p){
  const box=element('div','project-stage stage-'+p.id);
- if(p.id==='tick'){const image=element('img','tick-art');image.src='tick-original.svg';image.alt='Оригинальный клещ с янтарным брюшком и зелёным панцирем';image.width=420;image.height=310;box.append(image);}
- else if(p.id==='forge'||p.id==='voice'){const image=element('img','app-preview');image.src=p.id==='forge'?'forge-preview.png':'voice-preview.png';image.alt='Интерфейс '+p.title;image.width=p.id==='forge'?699:855;image.height=p.id==='forge'?662:664;box.append(image);}
- else if(p.id==='onlimit-gaming'||p.id==='moscow-pocket'){const image=element('img','app-preview');image.src=p.id==='onlimit-gaming'?'onlimit-gaming-preview.png':'moscow-pocket.svg';image.alt=p.title;image.width=900;image.height=500;box.append(image);}
- else if(p.id==='sergey-mitrofanov'){const image=element('img','app-preview');image.src='sergey-mitrofanov-preview.jpg';image.alt='Главная страница сайта застройщика Сергея Митрофанова';image.width=1265;image.height=713;box.append(image);}
- else if(p.id==='workshop'){const board=element('div','idea-board');board.setAttribute('aria-label','Идеи, обсуждение и план');const paper=element('div','idea-paper');paper.append(element('span','paper-rule'),element('strong','','Мастерская'),element('span','','Идеи и задачи'));const notes=element('div','idea-notes');['Идея','Обсуждение','План'].forEach(t=>notes.append(element('span','',t)));board.append(paper,notes);box.append(board);}
+ const previews={forge:'forge-20261201.jpg',voice:'voice-20261201.jpg',workshop:'workshop-20261201.jpg',tick:'tick-20261201.jpg','onlimit-gaming':'onlimit-gaming-20261201.jpg','moscow-pocket':'moscow-pocket-20261201.jpg','sergey-mitrofanov':'sergey-mitrofanov-preview.jpg'};
+ if(previews[p.id]){box.classList.add('stage-screenshot');const image=element('img','app-preview');image.src=previews[p.id];image.alt=p.id==='forge'?'Общая страница Character Forge с выбором игровой системы':'Главный экран '+p.title;image.width=p.id==='tick'?1280:1265;image.height=p.id==='tick'?720:712;box.append(image);}
  else box.append(icon(p),element('span','generic-title',p.title));
  return box;
 }
