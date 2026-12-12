@@ -1,16 +1,25 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Личные проекты Владислава: игры, приложения, сайты и лендинги"><meta name="theme-color" content="#EDF2F8"><meta property="og:title" content="Владислав — личные проекты"><meta property="og:description" content="Игры и приложения, которые можно открыть и попробовать"><meta property="og:type" content="website"><title>Владислав — личные проекты</title><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css?v=20261201-all-projects"><script defer src="content.js?v=20261201-all-projects"></script><script defer src="app.js?v=20261201-all-projects"></script><link rel="stylesheet" href="refresh.css?v=20261201-all-projects"></head>
-<body><a class="skip-link" href="#main">К содержимому</a>
-<header class="site-header"><a class="brand" href="#/" aria-label="Владислав — главная"><span class="brand-symbol" aria-hidden="true">в</span><span data-name>Владислав</span></a><nav class="main-nav" aria-label="Основная навигация"><a href="#projects" data-nav="projects">Проекты</a><a href="#/about" data-nav="about">Обо мне</a></nav><a class="github-nav" data-github target="_blank" rel="noopener noreferrer">GitHub</a></header>
-<main id="main" tabindex="-1">
-<div id="home-page">
-<section class="intro layout"><h1 id="tagline">Личные проекты</h1><p id="intro"></p></section>
-<section id="projects" class="catalog layout" aria-label="Каталог проектов">
-<div class="catalog-toolbar"><div class="filters" role="group" aria-label="Категории проектов"><button type="button" data-filter="all" aria-pressed="true">Все проекты</button><button type="button" data-filter="games" aria-pressed="false">Игры</button><button type="button" data-filter="training" aria-pressed="false">Тренинги</button><button type="button" data-filter="useful" aria-pressed="false">Полезное</button><button type="button" data-filter="sites" aria-pressed="false">Сайты/лендинги</button></div><span id="filter-status" role="status" aria-live="polite"></span></div>
-<div class="catalog-layout"><aside class="project-index"><div id="project-tabs" class="project-tabs" role="tablist" aria-label="Выберите проект" aria-orientation="vertical"></div><p class="selector-help">Выберите проект, чтобы посмотреть подробности</p></aside><div id="project-panel" class="project-panel" role="tabpanel" tabindex="0"></div></div><p id="empty-projects" class="empty-state" hidden>В этой категории пока нет проектов <button type="button" id="show-all">Показать все</button></p>
-</section></div>
-<section id="about-page" class="about-page layout" hidden><a class="back-link" href="#projects">К проектам</a><div class="about-intro"><div><h1 id="about-title" tabindex="-1"></h1><p class="about-name" data-name></p></div><div class="about-copy"><p id="about-text"></p><p id="approach-text"></p></div></div><div id="traits" class="interests"></div><a class="primary-action about-action" href="#projects">Смотреть проекты</a></section>
-</main>
-<footer class="site-footer layout"><p>© <span id="year">2026</span> <span data-name>Владислав</span></p><div><a data-github target="_blank" rel="noopener noreferrer">Исходники на GitHub</a><a href="editor.html">Редактор сайта</a></div></footer>
-<noscript><div class="layout noscript">Для просмотра каталога включите JavaScript в браузере. <a href="https://github.com/smerchik15">Открыть GitHub</a></div></noscript>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Владислав Митрофанов — проекты</title>
+<meta name="description" content="Игры, сайты и приложения Владислава Митрофанова. Character Forge, Onlimit Gaming, Москва в кармане и другие проекты">
+<meta name="theme-color" content="#f9f8ff"><meta property="og:title" content="Владислав Митрофанов — проекты"><meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg?v=13"><link rel="preload" href="gallery/extra.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="portfolio.css?v=20261213">
+<script>try{if(localStorage.getItem('vm-theme')==='dark')document.documentElement.dataset.theme='dark'}catch{}</script>
+<script defer src="content.js?v=20261213"></script><script defer src="app.js?v=20261213"></script>
+</head><body>
+<a class="skip" href="#projects">К проектам</a>
+<header class="wrap"><a class="brand" href="#/" aria-label="На главную"><img src="favicon.svg?v=13" width="38" height="38" alt=""><span id="handle"></span></a>
+<nav aria-label="Основная навигация"><a href="#projects">Проекты</a><a href="#/about">Обо мне</a></nav>
+<div class="tools"><a class="github" data-github target="_blank" rel="noopener noreferrer" aria-label="Профиль на GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.11.79-.25.79-.56v-2.22c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.69-1.29-1.69-1.05-.72.08-.71.08-.71 1.16.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.97.1-.75.4-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.73 0-1.27.45-2.31 1.19-3.12-.12-.3-.52-1.48.11-3.08 0 0 .98-.31 3.19 1.19a11 11 0 0 1 5.81 0c2.21-1.5 3.18-1.19 3.18-1.19.64 1.6.24 2.78.12 3.08a4.5 4.5 0 0 1 1.19 3.12c0 4.45-2.72 5.43-5.31 5.72.42.36.79 1.07.79 2.16v3.22c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg><span>GitHub</span></a>
+<button id="theme" class="icon" aria-label="Сменить тему"></button></div></header>
+<main class="wrap">
+<section class="hero"><div class="identity"><h1></h1><p id="intro"></p></div><div class="scene"><img src="gallery/computer.webp" width="1080" height="720" alt="" fetchpriority="high"></div></section>
+<section id="projects" aria-labelledby="gallery-title">
+<div class="toolbar"><h2 id="gallery-title">Проекты</h2><div class="filters" role="group" aria-label="Категории"></div><div class="views" role="group" aria-label="Вид каталога"><button class="icon" id="grid" aria-label="Галерея"></button><button class="icon" id="list" aria-label="Список"></button></div></div>
+<div class="gallery"></div><p id="status" role="status" class="sr"></p></section>
+<noscript>Включите JavaScript для просмотра каталога или <a href="https://github.com/smerchik15">перейдите на GitHub</a></noscript></main>
+<footer class="wrap"><span id="copyright"></span><a href="editor.html">Редактор сайта</a><a href="#/">Наверх</a></footer>
+<dialog aria-labelledby="modal-title"><button class="icon close" aria-label="Закрыть" autofocus></button><div class="detail"></div></dialog>
 </body></html>
