@@ -22,10 +22,10 @@ $('#intro').textContent=data.intro;
 $('[data-github]').href=link('',data.github).href;
 $('#copyright').textContent='© '+new Date().getFullYear()+' '+data.name;
 if(pref('portfolio-work-menu-v1')==='1')$('nav').append(link('Черновик','https://vladislav-work-draft.vladislavmitro.chatgpt.site/','private'));
-function theme(){const dark=document.documentElement.dataset.theme==='dark';$('#theme').innerHTML=icon(dark?'sun':'moon');$('#theme').setAttribute('aria-label',dark?'Светлая тема':'Тёмная тема');$('meta[name=theme-color]').content=dark?'#171521':'#faf9ff'}
+function theme(){const dark=document.documentElement.dataset.theme==='dark';$('#theme').innerHTML=icon(dark?'sun':'moon');$('#theme').setAttribute('aria-label',dark?'Светлая тема':'Тёмная тема');$('meta[name=theme-color]').content=dark?'#171521':'#fafbfc'}
 theme();$('#theme').onclick=()=>{const v=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=v;save('vm-theme',v);theme()};
 const categories={all:'Все',games:'Игры',useful:'Инструменты',training:'Тренинги',sites:'Сайты и лендинги'};
-const screens={forge:'forge-20261201.jpg','onlimit-gaming':'onlimit-gaming-20261201.jpg','moscow-pocket':'moscow-pocket-20261201.jpg',voice:'voice-20261201.jpg',workshop:'workshop-20261201.jpg',tick:'tick-20261201.jpg','sergey-mitrofanov':'sergey-mitrofanov-preview.jpg'};
+const screens={forge:'forge-20261201.jpg','onlimit-gaming':'gallery/onlimit-desktop.jpg','moscow-pocket':'gallery/m24-desktop.jpg',voice:'voice-20261201.jpg',workshop:'workshop-20261201.jpg',tick:'tick-20261201.jpg','sergey-mitrofanov':'sergey-mitrofanov-preview.jpg'};
 function cover(p){
  const c=el('div','poster art-'+p.id);c.setAttribute('aria-hidden','true');
  switch(p.id){
